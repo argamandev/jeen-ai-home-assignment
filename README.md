@@ -1,7 +1,5 @@
 # Document indexing and semantic search
 
-**Part 2 – Langflow:** [Download the customer service flow export](part-2-langflow/Jeen%20Customer%20Service%20Agent.json) to import it into Langflow.
-
 A Python CLI for indexing PDF and DOCX documents and searching their text by meaning. Gemini generates 768-dimensional embeddings using gemini-embedding-001. PostgreSQL stores them with pgvector. Document text and search queries are sent to the Gemini API.
 
 ## Installation (Windows PowerShell)
@@ -55,3 +53,5 @@ The query uses RETRIEVAL_QUERY embeddings and ranks chunks by cosine distance. I
 ## Error handling and limitations
 
 The CLI handles missing or unsupported files, documents without extractable text, embedding and database failures, and empty search results. PDF extraction uses embedded text; scanned PDFs require OCR first. DOCX extraction reads body paragraphs. The database uses filenames to identify documents, so use distinct names when indexing different files with the same strategy.
+
+**Part 2 – Langflow:** [Download the customer service flow export](part-2-langflow/Jeen%20Customer%20Service%20Agent.json) to import it into Langflow.
