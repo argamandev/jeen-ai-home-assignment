@@ -93,14 +93,14 @@ def chunk_paragraphs(text):
 
 
 parser = argparse.ArgumentParser(
-    description="Extract text from a DOCX document."
+    description="Index a PDF or DOCX document for semantic search."
 )
 
 parser.add_argument(
     "--file",
     required=True,
     type=Path,
-    help="Path to the DOCX file."
+    help="Path to the PDF (.pdf) or Word (.docx) file to index."
 )
 
 parser.add_argument(
