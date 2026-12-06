@@ -54,4 +54,6 @@ The query uses RETRIEVAL_QUERY embeddings and ranks chunks by cosine distance. I
 
 The CLI handles missing or unsupported files, documents without extractable text, embedding and database failures, and empty search results. PDF extraction uses embedded text; scanned PDFs require OCR first. DOCX extraction reads body paragraphs. The database uses filenames to identify documents, so use distinct names when indexing different files with the same strategy.
 
-**Part 2 – Langflow:** [Download the customer service flow export](part-2-langflow/Jeen%20Customer%20Service%20Agent.json) to import it into Langflow.
+## Part 2 – Agent Orchestration
+
+The second part of the assignment uses Langflow to coordinate three agents that handle customer support requests. [Download the flow export (JSON)](part-2-langflow/Jeen%20Customer%20Service%20Agent.json) to import it into Langflow.
